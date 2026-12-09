@@ -31,7 +31,7 @@ Request the paired data and fixed subject splits from the corresponding author u
 | `pretrianed.zip` | Prepared, approved external ME source datasets for secondary pretraining. |
 | `ME_APEX.zip` | The approved apex archive, with the trial-ID mapping expected by the Appendix B apex readers. |
 
-The release contains source and protocol only. The paper's trial files, split assignments, model checkpoints and per-trial predictions are provided separately where authorized. Do not derive a replacement split if exact manuscript comparison is the goal.
+The release contains source and protocol only. The paper's trial files, split assignments, model checkpoints and per-trial predictions are provided separately where authorized. Do not derive a replacement split if exact manuscript comparison is the goal. (The resources are available by contacting the corresponding author c_tong@swu.edu.cn and signing a data-use agreement.)
 
 ## Train the final unimodal pair, freeze it, and fit PODF
 
